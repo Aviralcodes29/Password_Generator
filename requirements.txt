@@ -1,0 +1,5 @@
+# Pure Python standard library - NO external dependencies!
+# Works with Python 3.6+
+# Modules used:
+# - random (secure randomness)
+# - string (character sets)
