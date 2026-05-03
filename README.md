@@ -38,8 +38,11 @@ python password_generator.py  # Python 3.6+
 
 ## 📁 Structure
 ├── password_generator.py # Main script
+
 ├── requirements.txt # Stdlib only
+
 ├── README.md # 📖 You're here
+
 └── demo.gif # Visual demo
 
 text
